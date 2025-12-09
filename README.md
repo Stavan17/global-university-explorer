@@ -46,3 +46,27 @@ This project was built as part of a technical placement assignment.
 ---
 
 ## 📁 Project Structure
+
+placement-task/
+├── backend/
+│ ├── models/
+│ │ └── University.js
+│ ├── scripts/
+│ │ └── ingestUniversities.js
+│ ├── data/
+│ │ └── universities.json
+│ ├── server.js
+│ └── .env
+│
+├── frontend/
+│ ├── src/
+│ │ ├── components/
+│ │ │ └── UniversityCard.jsx
+│ │ ├── App.jsx
+│ │ ├── App.css
+│ │ └── main.jsx
+│ └── index.html
+│
+└── README.md
+
+---
